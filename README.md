@@ -8,7 +8,7 @@ A local Python and Streamlit dashboard that uses a shared Excel workbook to trac
 
 **Main dashboard.** Fourteen indicators summarize the current workbook. Choose an indicator to see the same rows that contribute to its count. The image shows the ETT reminders drill-down.
 
-[Workflow views](#workflow-views) · [Screenshot gallery](#screenshot-gallery) · [Run locally](#run-locally) · [Try the demo](#try-the-demo) · [Architecture](#architecture) · [Verification](#verification)
+[Workflow views](#workflow-views) · [Screenshot gallery](#screenshot-gallery) · [Run locally](#run-locally) · [Try the demo](#try-the-demo) · [Architecture](#architecture) · [Internship report](#internship-report) · [Verification](#verification)
 
 ## Workflow views
 
@@ -89,20 +89,9 @@ Open [http://127.0.0.1:8501](http://127.0.0.1:8501) or the URL printed by Stream
 
 Excel is the source of record. A validated workbook snapshot feeds pages, counts and drill-downs. Changes pass through a single write path.
 
-```mermaid
-flowchart TD
-  Workbook["Eight-sheet Excel workbook"]
-  Snapshot["Validated snapshot"]
-  Rules["KPIs, reminders and clearance rules"]
-  Views["Streamlit views and exports"]
-  Write["Locked write with backup"]
-  Evidence["Local evidence store"]
-  Workbook --> Snapshot --> Rules --> Views
-  Evidence -->|Attachment availability| Rules
-  Views -->|Validated changes| Write
-  Write -->|Atomic replacement| Workbook
-  Write -->|File validation and storage| Evidence
-```
+[![Monochrome quality dashboard flowchart showing the Excel snapshot, rules, Streamlit views, local evidence and locked workbook write](docs/figures/pce-architecture.svg)](docs/figures/pce-architecture.svg)
+
+The workbook is validated into a snapshot for the quality rules and Streamlit views. Document availability contributes to readiness decisions. Proposed changes pass through a locked write and backup before the workbook is atomically replaced.
 
 | Source | Responsibility |
 | --- | --- |
@@ -110,6 +99,10 @@ flowchart TD
 | [quality.py](quality.py) | Defines the eight-sheet schema, shared KPI filters, independent 21-day reminder windows and evidence gates. |
 | [storage.py](storage.py) | Checks workbook and attachment inputs, rejects stale writes, saves content-addressed backups, replaces the workbook atomically and cleans up newly written attachments if their workbook update fails. |
 | [ui.py](ui.py) · [app.py](app.py) | Present the seven workflow views, downloads and dispatch actions. |
+
+## Internship report
+
+[Read the Quality Engineering Internship Report · Portfolio Edition (PDF)](docs/reports/pce-internship-report-public.pdf). It covers QC and QA practices, harness and PCB work, the original dashboard prototype and engineering lessons. The workbook, screenshots and fixtures in this repository belong to the separate synthetic demonstration.
 
 ## Verification
 

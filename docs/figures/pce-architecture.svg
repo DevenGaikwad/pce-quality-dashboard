@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="638" viewBox="0 0 1120 638" role="img" aria-labelledby="title desc">
+<title id="title">Quality dashboard architecture</title><desc id="desc">Excel is validated into a snapshot that supplies the quality rules and Streamlit views. Document availability feeds the rules. Edits pass through a locked write and backup before atomically replacing the workbook.</desc>
+<rect width="1120" height="638" fill="#FFFFFF"/>
+<text x="62" y="54" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#000000" text-anchor="start">Quality dashboard architecture</text>
+<text x="62" y="82" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="start">Synthetic Excel and Streamlit demonstration</text>
+<polyline points="251,188 251,240" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="251,240 245.5,228.0 256.5,228.0" fill="#000000"/>
+<polyline points="251,316 251,368" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="251,368 245.5,356.0 256.5,356.0" fill="#000000"/>
+<polyline points="251,444 251,496" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="251,496 245.5,484.0 256.5,484.0" fill="#000000"/>
+<polyline points="440,534 700,534" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="700,534 688.0,539.5 688.0,528.5" fill="#000000"/>
+<polyline points="865,496 865,414" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="865,414 870.5,426.0 859.5,426.0" fill="#000000"/>
+<polyline points="700,376 588,376 588,406 440,406" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="440,406 452.0,400.5 452.0,411.5" fill="#000000"/>
+<polyline points="1030,534 1070,534 1070,150 440,150" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="440,150 452.0,144.5 452.0,155.5" fill="#000000"/>
+<rect x="62" y="112" width="378" height="76" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="251.0" y="147.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#000000" text-anchor="middle">Eight-sheet Excel workbook</text>
+<text x="251.0" y="173.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="middle">Local source of record</text>
+<rect x="62" y="240" width="378" height="76" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="251.0" y="275.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#000000" text-anchor="middle">Validated snapshot</text>
+<text x="251.0" y="301.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="middle">Records and workbook fingerprint</text>
+<rect x="62" y="368" width="378" height="76" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="251.0" y="403.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#000000" text-anchor="middle">Quality rules</text>
+<text x="251.0" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="middle">KPIs, reminders and clearance</text>
+<rect x="62" y="496" width="378" height="76" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="251.0" y="531.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#000000" text-anchor="middle">Streamlit views and exports</text>
+<text x="251.0" y="557.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="middle">Browse records and submit changes</text>
+<rect x="700" y="338" width="330" height="76" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="865.0" y="373.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#000000" text-anchor="middle">Local evidence store</text>
+<text x="865.0" y="399.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="middle">Validated PDF or image attachments</text>
+<rect x="700" y="496" width="330" height="76" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="865.0" y="531.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#000000" text-anchor="middle">Locked write with backup</text>
+<text x="865.0" y="557.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="middle">Validate changes and back up</text>
+<text x="690" y="139" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="middle">Atomic workbook replacement</text>
+<text x="563" y="517" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#000000" text-anchor="middle">Proposed updates</text>
+<text x="883" y="462" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="start">Attachment handling</text>
+<text x="562" y="356" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#000000" text-anchor="middle">Available evidence</text>
+</svg>
